@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1796460827777,
+  "timestamp": 1796483981506,
   "index": "/index.html",
   "assetGroups": [
     {
@@ -147,7 +147,7 @@
     "/assets/i18n/ja.json": "fe381cccadc3ef5d50e6d01bc751af99d0748292",
     "/assets/i18n/ru.json": "a012f6d02b775fa5d9f3d28aefbc519dfad5bf37",
     "/assets/i18n/zh.json": "cdf851ea65dc1c767845d1b377ac9bcc3686073c",
-    "/assets/release.json": "2ba851bb4ca8168e2050c8eabb053a78446c4718",
+    "/assets/release.json": "abf55a25673338e6c5cbf9194cdba98b830b7fc9",
     "/chunk-2IABTPW7.js": "4fffbe061d51614cb80c15da0cd7527f2b875be2",
     "/chunk-2X7YK6LK.js": "2b51260b5d7b0c4587fbd24a45f3e31cbc044522",
     "/chunk-3KO2E24Z.js": "4491ce455d2748d89e8ee2ffff390362bb8cc8d5",
